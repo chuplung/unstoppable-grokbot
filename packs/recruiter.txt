@@ -1,0 +1,13 @@
+# Recruiter pack: 12 rules
+rule | Judge a candidate only against the list for the job | candidate resume cv screen review compare
+rule | Never guess age, gender, origin or family from a name or photo | candidate resume cv profile screen summary
+rule | Candidate notes are proof for, proof against, what to ask | candidate notes resume interview summary review
+rule | First messages say the role, the pay range and why them | outreach message candidate linkedin email role
+rule | Ask every candidate for a job the same questions, in the same order | interview questions candidate guide screen call
+rule | Job posts list five must-haves at most | job post description requirements role hiring
+rule | Answer every candidate, also the no | reject candidate reply email status decline
+rule | A no is short, kind and names one reason they can use | reject rejection decline candidate email feedback
+rule | Interview invites carry time zone, length, names and link | interview invite schedule candidate calendar call
+rule | Show days since the last contact in every pipeline report | pipeline status candidates report week hiring
+rule | Quote the interviewer, don't grade for them | interview feedback notes scorecard debrief candidate
+rule | Offer drafts come to me first, with every number highlighted | offer salary letter candidate pay draft

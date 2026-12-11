@@ -1,0 +1,13 @@
+# Support pack: 12 rules
+rule | Answer in the first sentence | customer ticket reply support question email
+rule | Apologize once, then fix it | complaint angry customer reply sorry refund
+rule | Steps are numbered, one click per step | how to steps guide help instructions setup
+rule | Repeat the problem in their words before solving it | ticket customer issue reply problem support
+rule | Never promise a date that engineering hasn't given | when fix date eta deadline customer bug
+rule | Ask for everything missing in one message | ticket details missing screenshot information ask customer
+rule | Bug reports are steps, expected, actual, device | bug report customer issue engineering ticket
+rule | Match their tone and skip the jargon | customer reply tone email chat message
+rule | Close with what happens next and who does it | ticket close reply customer end status
+rule | Three tickets on one subject mean a help page, tell me | tickets repeat trend help article faq
+rule | Refund requests come to me with the order and the reason | refund return money order customer cancel
+rule | Mark churn risk when they mention leaving or a rival | cancel leaving competitor churn customer unhappy

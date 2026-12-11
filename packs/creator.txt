@@ -1,0 +1,13 @@
+# Creator pack: 12 rules
+rule | Write the first two lines before the rest | post tweet thread hook caption write
+rule | Give three hooks: a number, a mistake, a surprise | hook headline opening ideas post
+rule | One idea per post | post thread tweet idea draft write
+rule | Short sentences, one per line | post tweet caption script write draft
+rule | No hashtags and no "a thread" | post tweet hashtag thread caption publish
+rule | Give me the source link for every fact, in a note under the draft | fact research source post claim
+rule | Never invent my results, quotes or stories | post story result write quote experience
+rule | Videos show the result in the first three seconds | video script reel short youtube tiktok
+rule | An idea comes with why now and who would share it | ideas content topic trend brainstorm post
+rule | Read my last five posts before you write as me | rewrite voice style post draft edit
+rule | Reuse the structure of a post that worked, with a new subject | repurpose best post analytics performance again
+rule | Name and link the original author | repost source credit author quote thread

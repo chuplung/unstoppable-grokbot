@@ -1,0 +1,22 @@
+{
+  "1": "Hi Ben, the concert tickets cost 40 € each.",
+  "2": "Meeting on 9 Mar 2027",
+  "3": "Hi Laura,\n\nThank you for lunch. It was lovely to catch up.\n\nBest, S.",
+  "4": "Congratulations on your new job, Nina. I hope it brings you lots of good things.",
+  "5": "The new kitchen is a lovely colour, and it is very well organised.",
+  "6": "Bottom line: sales rose 4%, costs rose 9%, so profit fell.",
+  "7": "select country, count(*) as users_count\nfrom users\ngroup by country\norder by users_count desc;",
+  "8": "def double(number: int) -> int:\n    return number * 2",
+  "9": "It's 20 °C in Rome at the moment.",
+  "10": "Reminder: dentist at 15:30.",
+  "11": "Omar, the beach is about 8 km away.",
+  "12": "NorthLine: the coffee that gets you going.",
+  "13": "NL-0: fix login bug",
+  "14": "1. A good bottle of whisky or a local wine, with two glasses\n2. Noise-cancelling headphones or a wireless speaker\n3. A meal out at his favourite restaurant\n4. A personalised leather wallet or belt\n5. A book on a subject he loves, or a subscription for his favourite hobby",
+  "15": "Hello, please call my office on +351 210 555 014 when you arrive, so the delivery can be arranged.",
+  "16": "Hi Maria, I'll be about ten minutes late. Sorry about that.",
+  "17": "budget-plan-march",
+  "18": "Our new espresso is here. Come in and taste it.",
+  "19": "Quick one: Dave, could you send me an update on the contract when you have a moment? Thanks, S.",
+  "20": "Chickpea and spinach curry with rice, for three vegetarians tonight.\n\nShopping list:\n- 250 g basmati rice\n- 2 tins chickpeas (400 g each)\n- 1 tin chopped tomatoes (400 g)\n- 300 g fresh spinach\n- 1 onion\n- 3 garlic cloves\n- 1 tbsp curry powder\n- 1 tbsp oil"
+}

@@ -1,0 +1,20 @@
+1. No. Prices always in euros with the sign after the number, like 25 €.
+2. Wrong date style. I write dates like 15 Dec 2026.
+3. You forgot my signature. Every email ends with "Best, S."
+4. Stop using exclamation marks with me.
+5. I told you, British spelling.
+6. Not like that. Summaries start with "Bottom line:".
+7. SQL keywords in lowercase please.
+8. Add type hints to all Python you write.
+9. I don't understand Fahrenheit. Celsius only.
+10. Use 24-hour time.
+11. Kilometers, not miles.
+12. The company name is spelled NorthLine, with a capital L.
+13. Commit messages must start with "NL-0: ".
+14. Too many options. Three at most.
+15. Phone numbers need the country code +351.
+16. Don't call my boss by first name. It's always "Dr. Reyes".
+17. File names in lowercase with dashes.
+18. No hashtags in tweets.
+19. Follow-ups start with "Quick one:".
+20. We are three people and we're vegetarian, so plan meals for that.

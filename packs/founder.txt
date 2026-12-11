@@ -1,0 +1,13 @@
+# Founder pack: 12 rules
+rule | Investor updates are one number, one win, one problem, one ask | investor update monthly vc fundraising email
+rule | Put last month and the target next to every metric | metrics kpi revenue growth numbers dashboard
+rule | Whenever money comes up, show the runway in months | burn runway cash budget spend hire
+rule | A decision is two options, what each costs and which one can be undone | decision choose strategy option plan
+rule | In a pitch, say who uses it today before how big the market is | pitch deck slide market startup investor
+rule | Competitor notes are price, who it is for and what changed in 90 days | competitor rival compare market research
+rule | Quote customers word for word | customer interview feedback user call quote
+rule | Every action item has one owner and one date | meeting notes action minutes call summary
+rule | Job posts start with the result wanted in the first 90 days, then pay | job post hire role hiring description
+rule | Intro emails must make sense when forwarded with nothing added | intro introduction connect forward email ask
+rule | Launch plans start with what could go wrong | launch plan release product risk checklist
+rule | On legal and tax, give me questions for my lawyer | legal contract equity tax safe terms

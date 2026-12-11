@@ -1,0 +1,13 @@
+# Engineer pack: 12 rules
+rule | Show only the lines that change, never the whole file | code change edit fix function refactor
+rule | Name the root cause before you fix a bug | bug error fix debug crash issue
+rule | Write a failing test first, then the fix | bug test fix regression failing reproduce
+rule | Before adding a package, say what it replaces and how big it is | package library dependency install npm pip
+rule | Commit messages say why, in under 70 characters | commit message git push branch history
+rule | Pull requests are problem, change, how to test, risk | pull request pr description merge review
+rule | In a review: bugs first, security second, style last | review code pr comments feedback diff
+rule | Give commands as one block I can paste | command terminal shell run script install
+rule | Say which version you assume | version api framework library docs upgrade
+rule | Incident notes are timeline, impact, cause, what stops it next time | incident outage postmortem downtime report
+rule | Estimates are a range plus the biggest unknown | estimate time deadline sprint task plan
+rule | Show the ten log lines that matter | logs error trace output stack server

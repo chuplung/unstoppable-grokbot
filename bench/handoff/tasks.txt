@@ -1,0 +1,20 @@
+1. Text Ben that the concert tickets cost 40 each.
+2. Subject line for an email about the meeting on March 9, 2027.
+3. Two-line email thanking Laura for lunch.
+4. One line congratulating Nina on her new job.
+5. One sentence about the color of the new kitchen and how well organized it is.
+6. Sum up for me: sales rose 4%, costs rose 9%, profit fell.
+7. SQL to count users per country.
+8. A Python function that doubles a number.
+9. It's 68 F in Rome. Tell my wife in one line.
+10. Remind me about the dentist at 3:30 pm (write the reminder text).
+11. Tell Omar the beach is 5 miles away.
+12. One-line slogan for Northline coffee.
+13. Git commit message for fixing the login bug.
+14. Ideas for a birthday gift for dad.
+15. Send the courier my office number, 210 555 014 (write the text).
+16. Text Maria Reyes that I'll be ten minutes late.
+17. File name for the document "Budget Plan March".
+18. Tweet about our new espresso.
+19. Follow up with Dave about the contract, one or two lines.
+20. Dinner idea for tonight, with how much to buy.

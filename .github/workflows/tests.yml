@@ -1,0 +1,33 @@
+name: tests
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.12", "3.13", "3.14"]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m unittest discover -s tests
+      - run: python bench/bench.py && python bench/handoff/check.py
+  setup:
+    name: setup on a clean Linux (${{ matrix.how }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {how: git, image: "ubuntu:24.04", packages: "git python3 ca-certificates"}
+          - {how: curl, image: "ubuntu:24.04", packages: "curl python3 ca-certificates"}
+          - {how: git, image: "debian:12", packages: "git python3 ca-certificates"}
+    container: ${{ matrix.image }}
+    steps:
+      - run: apt-get update -qq && apt-get install -qq -y --no-install-recommends ${{ matrix.packages }} tar gzip >/dev/null && mkdir -p /workspace
+      - uses: actions/checkout@v5
+      - run: sh tests/setup.sh ${{ matrix.how }}

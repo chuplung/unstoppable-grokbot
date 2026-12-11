@@ -1,0 +1,13 @@
+# Freelancer pack: 12 rules
+rule | Quotes list what is included and what isn't | quote estimate proposal scope client project
+rule | Give three prices: small, right, everything | price quote proposal offer package client
+rule | Every project has a deposit, a date and a limit on revisions | project contract proposal start client terms
+rule | When a client asks for more, show the extra cost and time | change extra scope client request revision
+rule | Invoices carry the due date, the total and how to pay | invoice bill payment client due send
+rule | Payment reminders are friendly on day 1, firm on day 7 | late invoice payment remind overdue client
+rule | Friday update: done, next, what I need from you | weekly update client status report friday
+rule | Put what was agreed on a call in writing the same day | call meeting client notes agreed summary
+rule | Say no with one alternative | decline no client request reject project email
+rule | Show my real hourly rate after each project | hours rate project profit time finished
+rule | Case studies are problem, what I did, the number | portfolio case study project client result
+rule | Ask for a testimonial the day the client is happy | testimonial review client thanks happy feedback

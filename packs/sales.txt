@@ -1,0 +1,13 @@
+# Sales pack: 12 rules
+rule | Before a call: who they are, what changed at their company, three questions | call meeting prep lead prospect company
+rule | Cold emails stay under 75 words and end with one question | cold email outreach prospect message write
+rule | The first line is about them | cold email outreach linkedin message intro
+rule | Every follow-up brings something new, never "just checking in" | follow up email remind prospect reply
+rule | After a call, log pain, budget, who decides and the next date | call notes crm summary meeting deal
+rule | A deal with no dated next step is stalled, say so | deal pipeline stage crm forecast review
+rule | Use the customer's own words for the problem | proposal email deal customer problem deck
+rule | Proposals fit one page: problem, result, price, start date | proposal quote offer document client
+rule | Meet an objection with one question before an answer | objection expensive price competitor reply pushback
+rule | State what the price includes and until when it holds | price quote discount offer proposal
+rule | Never invent a shared contact or an earlier talk | outreach email cold intro message linkedin
+rule | Write the real reason a deal was lost, in one sentence | lost deal reason closed crm report

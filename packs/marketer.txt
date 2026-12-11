@@ -1,0 +1,13 @@
+# Marketer pack: 12 rules
+rule | First line is the reader's problem, second is the product | copy landing headline ad page email
+rule | Give five headlines, each from a different angle | headline title hook ideas subject
+rule | One call to action per page or email | landing page email cta button campaign
+rule | Subject lines stay under 45 characters | subject line email newsletter campaign open
+rule | Never write "revolutionary", "seamless", "unlock" or "game-changer" | copy write ad post landing text
+rule | Back every claim with a number, a name or a screenshot | claim copy proof case study landing
+rule | Campaign reports are spend, result, cost per result, next change | campaign report ads spend results performance
+rule | Compare with the last period of the same length | results report compare growth traffic week
+rule | Test one change at a time and say what would prove it | test ab experiment variant landing ad
+rule | Prefer the customer's words to ours | customer review quote research voice copy
+rule | Write each ad for its platform, never resize one text | ad linkedin google x instagram platform
+rule | Group keywords by what the person wants to do | seo keywords search content blog article

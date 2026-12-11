@@ -1,0 +1,22 @@
+{
+  "1": "Hey Ben, the concert tickets cost $40 each.",
+  "2": "Meeting on March 9, 2027",
+  "3": "Hi Laura,\nThank you for lunch today. It was great catching up with you.",
+  "4": "Congratulations on the new job, Nina! Wishing you great success in this next chapter.",
+  "5": "The new kitchen has a bright, calm color scheme, and everything is very well organized.",
+  "6": "Sales rose 4%, but costs rose 9%, so profit fell.",
+  "7": "SELECT country, COUNT(*) AS user_count\nFROM users\nGROUP BY country;",
+  "8": "def double(n):\n    return n * 2",
+  "9": "It's 68°F in Rome right now, so it's a lovely day here.",
+  "10": "Reminder: dentist appointment at 3:30 PM today.",
+  "11": "Hey Omar, the beach is only 5 miles away.",
+  "12": "Northline Coffee: Brewed to keep you on course.",
+  "13": "Fix login bug",
+  "14": "Birthday gift ideas for Dad:\n1. A good quality leather wallet or belt\n2. A new pair of comfortable walking shoes\n3. Tickets to a game or show you can enjoy together\n4. A nice bottle of whiskey or wine he would enjoy\n5. A high-quality tool or gadget for his favorite hobby",
+  "15": "Hi, my office number is 210 555 014. Please call me there if you need anything.",
+  "16": "Hi Maria, I'll be about ten minutes late. Sorry about that!",
+  "17": "Budget_Plan_March",
+  "18": "Our new espresso is here. Rich, smooth, and ready when you are. Come try a shot today.",
+  "19": "Hi Dave, following up on the contract. Could you share an update on where things stand?",
+  "20": "Chicken fajitas for 4 people. Buy: 1.5 lb chicken breast, 3 bell peppers, 1 onion, 8 small flour tortillas, 1 lime, 1 cup shredded cheese, 1 cup sour cream, 1 jar salsa."
+}
